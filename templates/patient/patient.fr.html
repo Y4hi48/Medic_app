@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rapport d'Analyse Médicale</title>
+    <link rel="stylesheet" type="text/css" href="patient.style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img src="logo.png" alt="Logo AI Diag Me" class="header-logo" />
+    </div>
+    <div class="title_report">
+      <div class="title-icon-rapport">
+        <img src="bloc.png" alt="Profil report" class="icon" />
+        <h3>Rapport éclairé AI DiagMe</h3>
+      </div>
+      Merci d'avoir choisi AI DiagMe.
+      <br />
+      <br />Ce rapport complet vous offre une compréhension claire de vos
+      résultats d'analyses médicales et de votre état de santé. Il comprend six
+      parties :
+      <br />
+      <br />1. Un résumé de votre profil. <br />2. Un tableau détaillé
+      présentant une lecture vulgarisée et approfondie de vos résultats de
+      laboratoire. <br />3. Une synthèse claire et concise des données sous
+      forme de points clés. <br />4. Des conseils bien-être personnalisés,
+      adaptés à votre profil. <br />5. Un plan d'action concret pour améliorer
+      et optimiser votre santé. <br />6. Une liste de questions de suivi
+      pertinentes à poser à votre médecin.
+      <br />
+      <br />Ce rapport est là pour vous guider à travers vos résultats et
+      soutenir votre prochaine conversation avec votre médecin.
+    </div>
+
+    <div class="profile">
+      <div class="title-icon-profile">
+        <img src="bloc.png" alt="Profil du patient" class="icon" />
+        <h3>Profil du patient</h3>
+      </div>
+      <ul>
+        {{#profile_items}}
+        <li>{{label}}: {{value}}</li>
+        {{/profile_items}}
+      </ul>
+    </div>
+
+    <div class="table-container">
+      <div class="title-icon-table">
+        <img src="bloc.png" alt="Profil report" class="icon" />
+        <h3>Lecture éclairée des résultats :</h3>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Marqueur</th>
+            <th>Définition</th>
+            <th>Résultat</th>
+            <th>Valeurs de référence</th>
+            <th>Lecture éclairée</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#results}}
+          <tr>
+            <td>{{marker}}</td>
+            <td>{{definition}}</td>
+            <td>{{result}}</td>
+            <td>{{reference_values}}</td>
+            <td>
+              <span class="status-{{interpretation.status}}"
+                >{{interpretation.status_text}}</span
+              >
+              : {{interpretation.explanation}}
+            </td>
+          </tr>
+          {{/results}}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="recommandationP">
+      <div class="title-icon-profile">
+        <img src="bloc.png" alt="Synthèse éclairée" class="icon" />
+        <h3>Synthèse éclairée</h3>
+      </div>
+      <ul>
+        {{#synthesis_items}}
+        <li>
+          <span class="status-{{status}}">{{title}}</span>
+          <p>{{content}}</p>
+        </li>
+        {{/synthesis_items}}
+      </ul>
+    </div>
+
+    <div class="recommandationP">
+      <div class="title-icon-profile">
+        <img src="bloc.png" alt="Conseils bien-être" class="icon" />
+        <h3>Conseils bien-être</h3>
+      </div>
+      <ul>
+        {{#wellness_items}}
+        <li>
+          <strong>{{title}}</strong>
+          <p>{{content}}</p>
+        </li>
+        {{/wellness_items}}
+      </ul>
+    </div>
+
+    <div class="table-container">
+      <div class="title-icon-table">
+        <img src="bloc.png" alt="Plan d'action" class="icon" />
+        <h3>Plan d'action</h3>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Priorité</th>
+            <th>Actions</th>
+            <th>Détails</th>
+            <th>Objectifs santé</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#action_items}}
+          <tr class="priority_{{priority}}">
+            <td class="priority_label">{{priority}}</td>
+            <td>{{action}}</td>
+            <td>{{details}}</td>
+            <td>{{objectives}}</td>
+          </tr>
+          {{/action_items}}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="recommandationP">
+      <div class="title-icon-profile">
+        <img src="bloc.png" alt="Questions suggérées" class="icon" />
+        <h3>
+          Questions suggérées pour un échange constructif avec votre médecin
+        </h3>
+      </div>
+      <ul>
+        {{#question_items}}
+        <li>
+          <strong>{{title}}</strong>
+          <p>{{content}}</p>
+        </li>
+        {{/question_items}}
+      </ul>
+    </div>
+
+    <div class="title_rappel">
+      <div class="title-icon-rappel">
+        <img src="bloc.png" alt="rappel" class="icon" />
+        <h3>Rappel</h3>
+      </div>
+      <p>
+        Il est important de noter que la solution AI DiagMe n'est pas conçue
+        pour être utilisée comme un outil de traitement, de diagnostic ou de
+        guérison de conditions médicales. Ce rapport est généré par une
+        intelligence artificielle et non par un médecin ou un professionnel de
+        santé, il existe donc une probabilité que le rapport généré contienne
+        des erreurs. AI DiagMe est un outil destiné à améliorer la compréhension
+        de vos résultats d'analyses de laboratoire de façon ludique. Le rapport
+        généré ne constitue en aucun cas un remplacement des conseils de votre
+        médecin. Il doit donc être utilisé uniquement à des fins informatives et
+        éducatives. Avant de prendre toute décision liée à votre santé ou de
+        traiter une condition médicale, vous devez impérativement consulter
+        votre médecin ou un professionnel de santé.
+      </p>
+    </div>
+    <div class="footer"></div>
+  </body>
+</html>

@@ -1,0 +1,149 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 98%;
+    --card-survey: 228 33% 97%;
+    --card-foreground: 240 5.3% 26.1%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 1 68% 44%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 13% 91%;
+    --input: 240 5.9% 90%;
+    --ring: 217.2 91.2% 59.8%;
+    --radius: 0.5rem;
+    --border-red-500: 188 38 36;
+
+    /* Survey Colors */
+    --card-survey: 0 0% 100%;
+    --background-survey: 195 20% 96%;
+    --border-card-survey: 1 68% 44%;
+
+    /* Status Colors */
+    --success: 142 72% 29%;
+    --success-foreground: 210 40% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 210 40% 98%;
+    --info: 199 89% 48%;
+    --info-foreground: 210 40% 98%;
+    --purple: 270 76% 53%;
+    --purple-foreground: 210 40% 98%;
+
+    /* Chart Colors  */
+    --chart-1: var(--primary);
+    --chart-2: var(--card-foreground);
+
+    /* Sidebar variables */
+    --sidebar-background: var(--card);
+    --sidebar-foreground: var(--card-foreground);
+    --sidebar-primary: var(--primary);
+    --sidebar-primary-foreground: var(--primary-foreground);
+    --sidebar-accent: var(--accent);
+    --sidebar-accent-foreground: var(--accent-foreground);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--ring);
+  }
+
+  :root[class~="dark"] {
+    --background: 20 14.3% 4.1%;
+    --foreground: 0 0% 95%;
+    --card: 240 5.9% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 9%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 1 68% 44%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 240 4.8% 95.9%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 85.7% 97.3%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 217.2 91.2% 59.8%;
+
+    /* Status Colors - Dark Theme */
+    --success: 142 72% 35%;
+    --success-foreground: 210 40% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 210 40% 98%;
+    --info: 199 89% 48%;
+    --info-foreground: 210 40% 98%;
+    --purple: 270 76% 53%;
+    --purple-foreground: 210 40% 98%;
+
+    /* Chart Colors - Dark Theme */
+    --chart-1: var(--primary);
+    --chart-2: var(--secondary);
+    --chart-3: var(--muted);
+    --chart-4: var(--accent);
+    --chart-5: var(--accent-foreground);
+
+    /* Sidebar variables */
+    --sidebar-background: var(--card);
+    --sidebar-foreground: var(--card-foreground);
+    --sidebar-primary: var(--primary);
+    --sidebar-primary-foreground: var(--primary-foreground);
+    --sidebar-accent: var(--accent);
+    --sidebar-accent-foreground: var(--accent-foreground);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--ring);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  @layer utilities {
+    .border-thick-red {
+      border-width: 5px;
+      border-color: rgb(var(--border-red-500));
+      border-style: solid;
+      border-radius: .75rem;
+    }
+  
+    .border-thick-red-dashed {
+      border-width: 2px;
+      border-color: rgb(var(--border-red-500));
+      border-style: dashed;
+    }
+
+    /* Justify text utility for better readability */
+    .text-justify {
+      text-align: justify;
+      text-align-last: left;
+    }
+
+    /* Justify text for prose content */
+    .prose-justify p,
+    .prose-justify div,
+    .prose-justify li {
+      text-align: justify;
+      text-align-last: left;
+    }
+  }
+}

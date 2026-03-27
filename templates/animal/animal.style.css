@@ -1,0 +1,189 @@
+@page {
+    size: A4;
+    margin: 0cm;
+    padding: 0.5cm;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+section {
+    margin-bottom: 20px;
+    page-break-inside: avoid;
+}
+
+.header,
+.footer,
+.title_report,
+.recommendation_p,
+.interpretation_p {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 20px;
+}
+
+.logo {
+    height: 80px;
+    width: auto;
+}
+
+/* Title section */
+.title-icon-rapport,
+.title-icon-rappel,
+.title_icon_profil,
+.title_icon_resultats {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+h4 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+/* Lists */
+ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+ul li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+
+ul li::before {
+    content: "•";
+    color: #426270;
+    position: absolute;
+    left: 5px;
+}
+
+ol {
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+ol li {
+    margin-bottom: 8px;
+}
+
+/* Tables */
+.table_container {
+    margin: 20px 0;
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #ddd;
+    font-size: 11px;
+}
+
+th {
+    background-color: #d6e4f0;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Status text styling */
+[data-status="normal"] .status-text {
+    color: #57ab57;
+    font-weight: bold;
+}
+
+[data-status="warning"] .status-text {
+    color: #f9c54c;
+    font-weight: bold;
+}
+
+[data-status="alert"] .status-text {
+    color: #8b2424;
+    font-weight: bold;
+}
+
+/* Category status colors in synthesis section */
+.synthesis-item[data-status="normal"] .category {
+    color: #57ab57;
+    font-weight: bold;
+}
+
+.synthesis-item[data-status="warning"] .category {
+    color: #f9c54c;
+    font-weight: bold;
+}
+
+.synthesis-item[data-status="alert"] .category {
+    color: #8b2424;
+    font-weight: bold;
+}
+
+/* Wellness advice and questions */
+.wellness-item .category,
+.question-item .category {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Footer */
+.footer {
+    margin-top: 20px;
+    page-break-inside: avoid;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}

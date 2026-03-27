@@ -1,0 +1,254 @@
+@page {
+  size: A4;
+  margin: 0cm;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 12px; /* Increased base font size for better readability */
+  background-color: #f4f4f4;
+  color: #333;
+  margin: 0px;
+  padding: 15px; /* Marges standards pour A4 */
+  box-sizing: border-box;
+}
+
+.header {
+  background-color: #fff; /* Changed to white as per the design */
+  /*text-align: center;  Centered the header text */
+  padding: 10px 15px;
+  margin-bottom: 20px; /* Adjusted bottom margin for spacing */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+}
+
+.header img {
+  max-width: 100px;
+  height: auto;
+}
+
+.section {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Softened the shadow as per the design */
+}
+
+.section h2 {
+  color: #ff3b30; /* Adjusted to match the design */
+  margin: 0 0 15px 0; /* Increased bottom margin for spacing */
+}
+
+.section p {
+  font-size: 14px; /* Adjusted font size for paragraph */
+  color: #666; /* Adjusted text color */
+  line-height: 1.6; /* Increased line-height for better readability */
+}
+
+.icon-bullet {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.icon {
+  height: 20px; /* Adjust size for better visibility */
+  width: auto;
+}
+
+.bullet {
+  color: #ff3b30;
+  font-size: 22px; /* Adjusted for visual impact */
+}
+
+.dots {
+  height: 5px;
+  width: 5px;
+  background-color: #ff3b30; /* Changed dot color to match the header */
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 4px;
+}
+
+.header,
+.title_rappel,
+.profile,
+.results,
+.interpretationD,
+.interpretationP,
+.recommandationD,
+.recommandationP,
+.questionP,
+.title_report {
+  background-color: #ffffff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  text-align: justify;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0; /* Reset default margins */
+}
+
+ul li {
+  padding-left: 22px; /* Adjust padding for custom bullet */
+  position: relative;
+  margin-bottom: 10px; /* Spacing between list items */
+}
+
+ul li:before {
+  content: ""; /* Using an empty string for custom bullets */
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 5px;
+  width: 5px;
+  background-color: #ff3b30; /* Bullet color */
+  border-radius: 50%;
+}
+
+/* Adjustments for the table */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 20px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4); /* Soft shadow for subtlety */
+}
+
+th,
+td {
+  text-align: justify;
+  padding: 12px; /* Increased padding for a better look */
+  border: 1px solid #ddd;
+}
+
+th {
+  color: white; /* Changed to white for contrast */
+  font-size: 12px; /* Adjusted font size */
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+.red {
+  color: #ff3b30; /* Ensured consistency in red color */
+}
+
+.green {
+  color: green; /* Ensured consistency in red color */
+}
+
+/* Styles for the screenshot section, if you need to include screenshots */
+.screenshot-section {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 16px; /* Rounded corners for the section */
+}
+
+/* Styles de base pour le tableau */
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-container th,
+.table-container td {
+  padding: 8px;
+  text-align: justify;
+  border: 1px solid #ddd;
+}
+
+.table-container th {
+  background-color: #d6e4f0;
+  color: black;
+  text-align: center;
+}
+
+/* Style pour les lignes impaires dans tbody */
+.table-container tbody tr:nth-child(odd) {
+  background-color: #fff; /* Lignes impaires restent blanches */
+}
+
+/* Style pour les lignes paires dans tbody, avec un fond gris */
+.table-container tbody tr:nth-child(even) {
+  background-color: #f2f2f2; /* Lignes paires sont grisées */
+}
+
+.title-icon-rapport,
+.title-icon-rappel,
+.title-icon-profil,
+.title-icon-resultats {
+  display: flex; /* Active le mode flexbox */
+  align-items: center; /* Centre verticalement les enfants du flex container */
+  margin-bottom: 1em; /* Espace entre le titre et le contenu suivant */
+}
+
+.icon {
+  height: 50px; /* Ajustez en fonction de la taille désirée pour votre icône */
+  width: auto; /* Garde les proportions de l'image */
+  margin-right: 10px; /* Espace entre l'icône et le titre */
+}
+
+.logo {
+  height: 100px; /* Ajustez en fonction de la taille désirée pour votre icône */
+  width: auto; /* Garde les proportions de l'image */
+  margin-right: 10px; /* Espace entre l'icône et le titre */
+}
+
+.header,
+.footer {
+  position: relative;
+}
+
+.header::before,
+.footer::before,
+.header::after,
+.footer::after {
+  content: "";
+  position: absolute;
+  top: 30%;
+  transform: translateY(-50%);
+  height: 20px;
+  width: 200px;
+  /* background-image: url('point_red.png');
+   background-repeat: no-repeat; */
+}
+
+.header::before,
+.footer::before {
+  left: 0;
+}
+
+.header::after,
+.footer::after {
+  right: 0;
+}
+
+.header {
+  text-align: center; /* Centre le contenu du header */
+  /* ... vos autres styles pour le header ... */
+}
+
+.header-logo {
+  max-width: 100%; /* Assure que le logo ne déborde pas du header */
+  height: auto; /* Garde les proportions de l'image */
+  /* Ajustez la hauteur si nécessaire */
+}

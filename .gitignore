@@ -1,0 +1,267 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Python Virtual Environment
+venv/
+.venv/
+env/
+.env/
+
+# User uploaded files (temporary storage for testing)
+uploads/
+uploads/
+
+# Dependencies
+node_modules
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Testing files and directories
+coverage
+tests
+app/[lang]/chatbot-test/
+test_*.py
+*_test.py
+test-*.js
+*-test.js
+test_*.ts
+*_test.ts
+test-*.ts
+*-test.ts
+*.test.js
+*.test.ts
+*.spec.js
+*.spec.ts
+test_simple.py
+test_multilingual.js
+test-chatbot-profile-update.py
+test-profile-update.md
+
+# Suffixed versions and temporary variations
+*-broken.*
+*-clean.*
+*-simple.*
+*-old.*
+*-temp.*
+*-backup.*
+*-copy.*
+*-new.*
+*-original.*
+*-draft.*
+*with-memory.*
+*-with-memory.*
+
+# Development and testing components
+components/test/
+*/test/
+test/
+
+# Debug and temporary files
+debug_*.py
+*debug*.py
+*-debug.*
+*_debug.*
+temp_*.py
+*temp*.py
+*-temp.*
+*_temp.*
+
+# Backup and clean files
+*-clean.*
+*_clean.*
+*-backup.*
+*_backup.*
+*-broken.*
+*_broken.*
+*-simple.*
+*_simple.*
+*-copy.*
+*_copy.*
+
+# Test scripts in scripts/ directory
+/scripts/test-*
+/scripts/*test*
+/scripts/simple-*test*
+/scripts/create-test-*
+/scripts/fix-test-*
+/scripts/check-*
+/scripts/debug-*
+/scripts/test_*
+scripts/test-context-to-prompt.ts
+scripts/test-db-connection.ts
+scripts/test-models.ts
+scripts/test-passwords.ts
+scripts/test-prisma-models.ts
+scripts/test-prisma-profile.ts
+scripts/test-user-data-service.ts
+scripts/create-test-profile.ts
+scripts/create-test-user.ts
+scripts/fix-test-user-hash.ts
+scripts/simple-profile-test.ts
+scripts/check-passwords.ts
+scripts/check-profile-constraints.ts
+scripts/check-users.ts
+scripts/debug-auth.ts
+
+# Python test and development files
+python/chatbot_bridge_broken.py
+python/chatbot_bridge_clean.py
+python/chatbot_bridge_fixed.py
+python/chatbot_bridge_openrouter.py
+python/chatbot_bridge_simple.py
+python/claudePDFSurveyTest.py
+python/test_*.py
+python/*test*.py
+python/*_broken.py
+python/*_clean.py
+python/*_fixed.py
+python/*_simple.py
+
+# Document analysis testing files (created today)
+python/test_environment.py
+python/test_chatbot_env.py
+python/quick_test.py
+python/output.txt
+DOCUMENT_ANALYSIS_FIXES.md
+DOCUMENT_ANALYSIS_ENHANCEMENTS.md
+HEALTH_DOCUMENTS_SUMMARY.md
+
+# Environment examples and local configs
+# (removed .env.local.example as it no longer exists)
+
+# Obsolete and legacy files
+Server/feedback.js - obsolete
+Server/*.js - obsolete
+
+# Next.js
+.next/
+out/
+uploads/
+cursor
+next-env.d.ts
+
+# Build outputs
+/build
+/dist
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+.tmp/
+.temp/
+
+# Debug files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Vercel
+.vercel
+
+# Database files (but keep migrations)
+*.db
+*.sqlite
+*.sqlite3
+
+# Manual SQL files (for local testing only)
+create profile.sql
+add columns profile.sql
+
+# Python specific
+.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmyp.json
+
+# Certificate files
+*.pem
+*.key
+*.crt
+*.p12
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Local configuration overrides
+config.local.*
+settings.local.*
+
+# Non-essential and development files
+ecosystem.config.js
+pm2start.sh
+
+# Keep documentation and logs (as requested)
+# docs/ - KEEP ALL DOCUMENTATION
+# *.md - KEEP ALL MARKDOWN FILES
+# logs/ - KEEP LOG DIRECTORIES
+# *.log - KEEP LOG FILES (but exclude specific error logs)
+
+# Exclude specific problematic log files
+error.log
+debug.log
+.env.bloodsense
+
+# LaTeX generated files
+latex-report-fr/*.aux
+latex-report-fr/*.fdb_latexmk
+latex-report-fr/*.fls
+latex-report-fr/*.log
+latex-report-fr/*.out
+latex-report-fr/*.pdf
+latex-report-fr/*.synctex.gz
+
+# Security/debug utilities not intended for commit
+scripts/inspect-ai-provider.ts
+scripts/seed-ai-provider.ts
+scripts/verify-azure-key.ts

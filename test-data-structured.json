@@ -1,0 +1,55 @@
+[
+  {
+    "id": "test-analysis-1",
+    "user_id": "test-user-1",
+    "patient_profile": {
+      "age": 35,
+      "sex": "Male",
+      "height": "175 cm",
+      "weight": "75 kg",
+      "smoking_status": "Non-smoker",
+      "alcohol_consumption": "Social drinker",
+      "exercise_frequency": "3-4 times per week",
+      "sleep_hours": "7-8 hours",
+      "diet_type": "Mediterranean",
+      "stress_level": 3
+    },
+    "analysis_results": {
+      "blood_pressure": "120/80",
+      "heart_rate": "70 bpm",
+      "cholesterol": "180 mg/dL",
+      "blood_sugar": "90 mg/dL"
+    },
+    "wellness_advice": {
+      "recommendations": [
+        "Continue current exercise routine",
+        "Maintain Mediterranean diet",
+        "Monitor stress levels"
+      ]
+    },
+    "created_at": "2025-08-25T10:00:00Z"
+  },
+  {
+    "id": "test-analysis-2", 
+    "user_id": "test-user-2",
+    "patient_profile": {
+      "age": 42,
+      "sex": "Female",
+      "height": "165 cm",
+      "weight": "68 kg",
+      "smoking_status": "Former smoker",
+      "alcohol_consumption": "Occasional",
+      "exercise_frequency": "Daily walks",
+      "sleep_hours": "6-7 hours",
+      "diet_type": "Vegetarian",
+      "stress_level": 4
+    },
+    "analysis_results": {
+      "blood_pressure": "135/85",
+      "heart_rate": "75 bpm",
+      "cholesterol": "200 mg/dL",
+      "hemoglobin": "12.5 g/dL"
+    },
+    "created_at": "2025-08-26T14:30:00Z"
+  }
+]

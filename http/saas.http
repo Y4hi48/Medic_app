@@ -1,0 +1,21 @@
+
+### SERVEUR DE runSurveyPaiment Avec IMAGE
+
+POST https://aidiagme.fr/api/survey/traitment
+content-type: application/json
+
+{"id":"e75c97e0-68a9-4a24-9186-fb87421db424","userId":"ff2dee53-ea2d-4e74-bdfa-452884c52db1","survey_id":"e75c97e0-68a9-4a24-9186-fb87421db424","filename":"e75c97e0-68a9-4a24-9186-fb87421db424.pdf","filepassword":"D200924192","email":"benzakin@gmail.com","lang":"fr","prompt":"fr-patient-externe","header":"headerFr","footer":"footerFr","servertype":null,"lastname":"kleinbeck","firstname":"louis","raison":"Bilan de santé de routine","sexe":"Masculin","age":25,"taille":180,"poids":80,"unit_poids":"kg","unit_taille":"cm","fume":"Non","alcool":"Non","allergie":"Non","physique":"Non","regime":"Non","antecedents_medicaux":"Non","antecedents_familiaux":"Non","medicament_en_cours":"Non","symptomes_actuels":"Non","result_diag":null,"date_creation":"2025-01-25T18:24:00.441Z","url_file":null,"url_file_result":null,"json_data":"{"raison":[{"en":"Routine health check-up","fr":"Bilan de santé de routine"}],"sexe":[{"en":"Male","fr":"Masculin"}],"status":"IN_PROGRESS","age":25,"taille":180,"poids":80,"unit_poids":"kg","unit_taille":"cm","fume":[{"en":"No","fr":"Non"}],"alcool":[{"en":"No","fr":"Non"}],"physique":[{"en":"No","fr":"Non"}],"regime":[{"en":"No","fr":"Non"}],"antecedents_medicaux":[{"en":"No","fr":"Non"},{"en":"No","fr":"Non"}],"medicament_en_cours":[{"en":"No","fr":"Non"}],"symptomes_actuels":[{"en":"No","fr":"Non"}],"allergie":[{"en":"No","fr":"Non"}],"prompt":"fr-patient-externe","lang":"fr","header":"headerFr","footer":"footerFr"}","debug_python":null,"result_html":null,"send_mail_feedback":false,"session_id":"cs_live_b1dfVuwBaMJiFGgVWqwEqV477vxTJtHrpLStZlrfjf4KfKUOARYl9xRjy1","status":"COMPLETED","payment_status":"PAID","nameandfirstname":"ben eric"}
+
+
+# python3 python/claudePDFSurvey.py "e75c97e0-68a9-4a24-9186-fb87421db424" "25" "Masculin" "80 kg" "180 cm" "Non" "Non" "Non" "Non" "Non" "Non" "Non" "Non" "Non" "D200924192" "ben eric" "Bilan de santé de routine" "fr" "fr-patient-externe" "headerFr" "footerFr"
+
+# python3 python/claudePDFSurvey.py "c142035d-a6aa-4ccc-908b-d2d80b34e47c" "55" "Feminin" "55 kg" "180 cm" "Non" "Non" "Non" "Non" "Non" "Non" "Non" "Non" "Non" "" "ben eric" "Bilan de santé de routine" "fr" "fr-patient-externe" "headerFr" "footerFr"
+
+# python3 python/claudePDFSurvey.py "e75c97e0-68a9-4a24-9186-fb87421db424" "58" "" "78 kg" "165 cm" "" "" "" "" "" "" "" "" "" "" "Marie Curie" "" "it" "it-patient-externe" "it-header" "it-footer""
+
+### SERVEUR local
+POST http://localhost:3000/api/survey/traitment
+content-type: application/json
+
+{"id":"e75c97e0-68a9-4a24-9186-fb87421db424","userId":"ff2dee53-ea2d-4e74-bdfa-452884c52db1","survey_id":"e75c97e0-68a9-4a24-9186-fb87421db424","filename":"e75c97e0-68a9-4a24-9186-fb87421db424.pdf","filepassword":"D200924192","email":"benzakin@gmail.com","lang":"it","prompt":"it-patient-externe","header":"it-header","footer":"it-footer","servertype":null,"lastname":"kleinbeck","firstname":"louis","raison":"Bilan de santé de routine","sexe":"Masculin","age":25,"taille":180,"poids":80,"unit_poids":"kg","unit_taille":"cm","fume":"Non","alcool":"Non","allergie":"Non","physique":"Non","regime":"Non","antecedents_medicaux":"Non","antecedents_familiaux":"Non","medicament_en_cours":"Non","symptomes_actuels":"Non","result_diag":null,"date_creation":"2025-01-25T18:24:00.441Z","url_file":null,"url_file_result":null,"json_data":"{"raison":[{"en":"Routine health check-up","fr":"Bilan de santé de routine"}],"sexe":[{"en":"Male","fr":"Masculin"}],"status":"IN_PROGRESS","age":25,"taille":180,"poids":80,"unit_poids":"kg","unit_taille":"cm","fume":[{"en":"No","fr":"Non"}],"alcool":[{"en":"No","fr":"Non"}],"physique":[{"en":"No","fr":"Non"}],"regime":[{"en":"No","fr":"Non"}],"antecedents_medicaux":[{"en":"No","fr":"Non"},{"en":"No","fr":"Non"}],"medicament_en_cours":[{"en":"No","fr":"Non"}],"symptomes_actuels":[{"en":"No","fr":"Non"}],"allergie":[{"en":"No","fr":"Non"}],"prompt":"fr-patient-externe","lang":"fr","header":"headerFr","footer":"footerFr"}","debug_python":null,"result_html":null,"send_mail_feedback":false,"session_id":"cs_live_b1dfVuwBaMJiFGgVWqwEqV477vxTJtHrpLStZlrfjf4KfKUOARYl9xRjy1","status":"COMPLETED","payment_status":"PAID","nameandfirstname":"ben eric"}
+

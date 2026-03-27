@@ -1,0 +1,69 @@
+model AnimalSurvey {
+  id                String   @id @default(uuid())
+  userId            String
+  user              User     @relation(fields: [userId], references: [id])
+  survey_id         String   @unique
+  filename          String?
+  filepassword      String?
+  email             String?
+  petName           String?
+  ownerFirstname    String?
+  ownerLastname     String?
+  animal            String?
+  breed             String?
+  reason            String?
+  sex               String?
+  age               String?
+  weight            String?
+  lifestyle         String?
+  activityLevel     String?
+  diet              String?
+  medicalHistory    String?
+  currentMedications String?
+  currentSymptoms   String?
+  allergies         String?
+  lang              String   @default("fr")
+  prompt            String?  @db.Text
+  header            String?  @db.Text
+  footer            String?  @db.Text
+  json_data         String?  @db.Text
+  debug_python      String?  @db.Text
+  result_html       String?  @db.Text
+  url_file          String?
+  url_file_result   String?
+  send_mail_feedback Boolean @default(false)
+  send_mail_reminder Boolean @default(false)
+  session_id        String?
+  status            SurveyStatus @default(PENDING)
+  payment_status    PaymentStatus @default(UNPAID)
+  analysisResult    AnimalAnalysisResult?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@map("animal_surveys")
+  @@index([survey_id])
+  @@index([userId])
+}
+
+model AnimalAnalysisResult {
+  id                   String   @id @default(uuid())
+  survey_id            String   @unique @map("survey_id")
+  survey               AnimalSurvey @relation(fields: [survey_id], references: [id])
+  metadata             Json?
+  animal_profile       Json?    @map("animal_profile")
+  analysis_results     Json?    @map("analysis_results")
+  synthesis            Json?
+  wellness_advice      Json?    @map("wellness_advice")
+  veterinarian_questions Json?  @map("veterinarian_questions")
+  created_at           DateTime @default(now()) @map("created_at")
+  updated_at           DateTime @updatedAt @map("updated_at")
+
+  @@map("animal_analysis_results")
+  @@index([survey_id])
+}
+
+// Add relation to User model
+model User {
+  // ... existing fields ...
+  animalSurveys AnimalSurvey[]
+} 

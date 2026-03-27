@@ -1,0 +1,16 @@
+[
+  {
+    "id": "test-analysis-unstructured-1",
+    "user_id": "test-user-3",
+    "analysis_text": "Patient is a 28-year-old female who maintains an active lifestyle. She exercises regularly, running 5 times per week for approximately 45 minutes. Her height is 170 cm and weight is 62 kg, giving her a healthy BMI. She follows a balanced diet with plenty of vegetables and lean proteins. She doesn't smoke and only drinks alcohol occasionally on weekends. She typically sleeps 8 hours per night and reports low stress levels (2 out of 10). Recent blood work shows normal cholesterol levels at 165 mg/dL and blood pressure of 115/75.",
+    "recommendations": "Continue current exercise routine and healthy eating habits. Consider adding strength training twice per week. Monitor hydration levels and ensure adequate protein intake for recovery.",
+    "created_at": "2025-08-27T09:15:00Z"
+  },
+  {
+    "id": "test-analysis-unstructured-2",
+    "user_id": "test-user-4", 
+    "analysis_text": "Male patient, 55 years old, sedentary lifestyle with desk job. Height 180cm, weight 85kg. Former heavy smoker (quit 2 years ago), moderate alcohol consumer (2-3 drinks daily). Poor sleep quality, averaging 5-6 hours per night. High stress job contributing to stress level of 7/10. Diet consists mainly of processed foods and takeout meals. Blood pressure elevated at 145/95. Cholesterol borderline high at 220 mg/dL. Needs immediate lifestyle interventions.",
+    "action_plan": "1. Reduce alcohol intake to recommended levels 2. Implement stress management techniques 3. Improve sleep hygiene 4. Start with light exercise - 20 minute walks daily 5. Dietary consultation for meal planning",
+    "created_at": "2025-08-27T11:45:00Z"
+  }
+]

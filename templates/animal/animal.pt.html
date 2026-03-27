@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Análise Veterinária</title>
+    <link rel="stylesheet" href="animal.style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <h1>Relatório de Análise Veterinária</h1>
+    </header>
+
+    <section class="title_report">
+      <div class="title-icon-rapport">
+        <img src="bloc.png" alt="Perfil relatório" class="icon" />
+        <h1>Relatório Informativo AI DiagMe</h1>
+      </div>
+      <p>Obrigado por escolher AI DiagMe.</p>
+      <p>
+        Este relatório completo oferece uma compreensão clara dos resultados das
+        análises médicas e do estado de saúde do seu animal. Inclui cinco
+        partes:
+      </p>
+      <ol>
+        <li>Um resumo do perfil do seu animal.</li>
+        <li>
+          Uma tabela detalhada apresentando uma leitura simplificada e
+          aprofundada dos resultados laboratoriais.
+        </li>
+        <li>Uma síntese clara e concisa dos dados em pontos-chave.</li>
+        <li>
+          Conselhos de bem-estar personalizados, adaptados ao perfil do seu
+          animal.
+        </li>
+        <li>
+          Perguntas sugeridas para um diálogo construtivo com seu veterinário.
+        </li>
+      </ol>
+      <p>Boa leitura!</p>
+    </section>
+
+    <section class="recommendation_p">
+      <div class="title_icon_profil">
+        <img src="bloc.png" alt="Perfil do animal" class="icon" />
+        <h2>Perfil do Animal</h2>
+      </div>
+      <ul>
+        {{animal_profile}}
+      </ul>
+    </section>
+
+    <section class="interpretation_p">{{analysis_results}}</section>
+
+    <section class="recommendation_p">{{synthesis}}</section>
+
+    <section class="recommendation_p">{{wellness_advice}}</section>
+
+    <section class="recommendation_p">{{veterinarian_questions}}</section>
+
+    <div class="footer">
+      <div class="title-icon-rappel">
+        <img src="bloc.png" alt="lembrete" class="icon" />
+        <h3>Lembrete</h3>
+      </div>
+      <p>
+        É importante notar que a solução AI DiagMe não foi projetada para ser
+        usada como uma ferramenta para tratar, diagnosticar ou curar condições
+        médicas veterinárias. Este relatório é gerado por inteligência
+        artificial e não por um veterinário ou profissional de saúde animal,
+        portanto, existe a possibilidade de que o relatório gerado possa conter
+        erros. AI DiagMe é uma ferramenta projetada para melhorar a compreensão
+        dos resultados de testes laboratoriais de forma envolvente. O relatório
+        gerado não substitui os conselhos do seu veterinário. Portanto, deve ser
+        usado apenas para fins informativos e educacionais. Antes de tomar
+        qualquer decisão relacionada à saúde do seu animal ou tratar uma
+        condição médica, você deve consultar seu veterinário.
+      </p>
+    </div>
+  </body>
+</html>

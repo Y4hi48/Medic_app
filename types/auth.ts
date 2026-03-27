@@ -1,0 +1,17 @@
+export type AuthErrorCode =
+  | 'EMAIL_REQUIRED'
+  | 'INVALID_LOCALE'
+  | 'USER_NOT_FOUND'
+  | 'EMAIL_NOT_VERIFIED'
+  | 'SEND_LINK_FAILED'
+  | 'EMAIL_ALREADY_REGISTERED'
+  | 'SENDGRID_CONTACT_FAILED'
+  | 'UPDATE_USER_FAILED'
+  | 'REGISTRATION_FAILED'
+  | 'REGISTRATION_PROCESS_FAILED'
+  | 'INVALID_CREDENTIALS';
+
+export interface AuthError {
+  code: AuthErrorCode;
+  error: string;
+}

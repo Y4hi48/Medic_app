@@ -1,0 +1,1543 @@
+{
+    "form": {
+        "validation": {
+            "required": "This field is required",
+            "invalidEmail": "Please enter a valid email address",
+            "emailMissingAt": "Please include an '@' in the email address. '{value}' is missing an '@'",
+            "typeMismatch": "Please match the requested format",
+            "badInput": "Please enter a valid value",
+            "stepMismatch": "Please enter a valid value",
+            "rangeOverflow": "Value must be less than or equal to {max}",
+            "rangeUnderflow": "Value must be greater than or equal to {min}",
+            "tooLong": "Please shorten this text to {maxLength} characters or less",
+            "tooShort": "Please lengthen this text to {minLength} characters or more",
+            "patternMismatch": "Please match the requested format",
+            "radioRequired": "Please select one of these options"
+        },
+        "loading": "Loading..."
+    },
+    "auth": {
+        "errors": {
+            "EMAIL_REQUIRED": "Email is required",
+            "INVALID_LOCALE": "Invalid language selection",
+            "USER_NOT_FOUND": "User not found. Please register first.",
+            "EMAIL_NOT_VERIFIED": "Email not verified. Please register first.",
+            "SEND_LINK_FAILED": "Failed to send magic link. Please try again later.",
+            "EMAIL_ALREADY_REGISTERED": "Email already registered and verified",
+            "SENDGRID_CONTACT_FAILED": "Failed to create contact. Please try again later.",
+            "UPDATE_USER_FAILED": "Failed to update user. Please try again later.",
+            "REGISTRATION_FAILED": "Failed to register user. Please try again later.",
+            "REGISTRATION_PROCESS_FAILED": "Failed to process registration. Please try again later.",
+            "INVALID_CREDENTIALS": "Invalid email or password"
+        }
+    },
+    "navigation": {
+        "home": "Home",
+        "recentActivities": "Recent activities",
+        "settings": "Settings",
+        "signout": "Sign Out",
+        "aiAnalysis": "AI Analysis",
+        "sidebar": {
+            "adminDashboard": "Admin dashboard",
+            "userManagement": "User management",
+            "managePrompts": "Manage prompts",
+            "manageTemplates": "Manage templates",
+            "recentActivities": "Recent activities",
+            "documents": "My health documents",
+            "analysis": "My AI reports",
+            "connectedObjects": "Connected objects",
+            "personalityTests": "Personality tests",
+            "radiography": "Radiography",
+            "healthChatbot": "Health chatbot",
+            "account": "Account",
+            "theme": "Theme",
+            "light": "Light",
+            "dark": "Dark",
+            "language": "Language",
+            "shop": "Shop",
+            "teleconsultation": "Teleconsultation",
+            "virtualCoach": "Virtual coach",
+            "premium": "Premium",
+            "newAnalyse": "Launch an AI analysis",
+            "newAnalyseAnimal": "Animal analysis",
+            "aiConfigs": "AI Configurations"
+        }
+    },
+    "setPassword": {
+        "title": "Set Your Password",
+        "password": "Password",
+        "verifyPassword": "Verify Password",
+        "submit": "Set Password",
+        "invalidToken": "Invalid or Expired Link",
+        "invalidTokenMessage": "The password reset link is invalid or has expired. Please request a new one.",
+        "backToSignIn": "Back to Sign In"
+    },
+    "signin": {
+        "title": "Sign in to your account",
+        "useMagicLink": "Use magic link ✨",
+        "sendMagicLink": "Send magic link",
+        "usePassword": "Use password",
+        "or": "or",
+        "email": "Email",
+        "password": "Password",
+        "signIn": "Sign in",
+        "signUpTitle": "Don't have an account?",
+        "signUp": "Sign up",
+        "magicLinkSent": "Check your email for the magic link to sign in.",
+        "verifying": "Verifying your magic link...",
+        "invalidToken": "Invalid or Expired Link",
+        "invalidTokenMessage": "The magic link is invalid or has expired. Please request a new one.",
+        "tryAgain": "Try Again"
+    },
+    "signup": {
+        "title": "Sign Up",
+        "name": "Name",
+        "email": "Email",
+        "submit": "Sign Up",
+        "signinTitle": "Already have an account?",
+        "signin": "Sign In",
+        "successMessage": "Please check your email to set your password and complete your registration."
+    },
+    "launchAnalysis": {
+        "header": {
+            "title": "Please complete the patient's information to receive the AI report",
+            "timeLabel": "Time required: ",
+            "time": "2 minutes"
+        },
+        "modal": {
+            "title": "Existing session detected",
+            "description": "We have detected an analysis in progress. Would you like to resume where you were or start a new analysis?",
+            "newAnalysis": "New analysis",
+            "resume": "Resume"
+        },
+        "pdf": {
+            "title": "Upload your lab tests in PDF format.",
+            "drag": "Choose a file or drag it here.",
+            "upload": "or click to select",
+            "change": "Change file",
+            "passwordLabel": "If the PDF file is protected, enter the password",
+            "passwordDescription": "If it is not the case, click on 'Next'.",
+            "passwordPlaceholder": "Password (optional)",
+            "submit": "Next",
+            "loading": "Loading...",
+            "errors": {
+                "selectFile": "Please select a PDF file",
+                "reupload": "Please reupload the PDF file",
+                "processing": "An error occurred while processing the PDF. Please try again.",
+                "passwordRequired": "This PDF is password protected. Please enter the password.",
+                "wrongPassword": "The password you entered is incorrect. Please try again."
+            }
+        },
+        "personalInfo": {
+            "title": "Personal information",
+            "description": "Please complete your personal information",
+            "firstname": "Patient's first name",
+            "firstnameDescription": "We ask for the patient's first name to locate and remove it from the file before processing the data.",
+            "lastname": "Patient's last name",
+            "lastnameDescription": "We ask for the patient's last name to locate and remove it from the file before processing the data.",
+            "email": "Email",
+            "emailDescription": "We send the AI report by email.",
+            "confirmEmail": "Email confirmation",
+            "confirmEmailDescription": "Please confirm your email address to ensure you receive the AI report.",
+            "confirm1": "I confirm that I am over 18 years old, that I accept your ",
+            "confirm2": "and that I have read your ",
+            "confirm3": "I understand and accept that the medic report is for informational and educational purposes only, not a medical diagnosis, treatment advice, or a substitute for consulting a healthcare professional, whom I must contact regarding any health concerns or decisions.",
+            "terms": "Terms of Service",
+            "privacy": "Privacy Policy",
+            "urlTermsUS": "https://www.aidiagme.com/terms-of-service-ai-diag-me/",
+            "urlTermsEU": "https://www.aidiagme.fr/conditions-generales-d-utilisation/",
+            "urlPrivacyUS": "https://www.aidiagme.com/privacy-policy/",
+            "urlPrivacyEU": "https://www.aidiagme.fr/politique-de-confidentialite/",
+            "no": "No",
+            "yes": "Yes",
+            "termsDescription": "Please read and accept our terms of use and privacy policy to continue.",
+            "submit": "Next",
+            "loading": "Loading...",
+            "back": "Previous",
+            "errors": {
+                "emailMismatch": "Email addresses do not match",
+                "termsRequired": "You must accept to continue",
+                "createSurvey": "An error occurred. Please try again.",
+                "passwordRequired": "The uploaded file needs a password. Please enter it in the dedicated field before clicking 'Next'.",
+                "missingPdf": "Please upload your PDF file first"
+            },
+            "resumeDialog": {
+                "title": "Resume Survey",
+                "description": "We found ongoing surveys with your email. Would you like to resume one or start a new one?",
+                "resume": "Resume Selected Survey",
+                "newSurvey": "Start New Survey",
+                "date": "Creation Date",
+                "status": "Status",
+                "payment": "Payment Status",
+                "inProgress": "In Progress",
+                "pending": "Pending",
+                "paid": "Paid",
+                "unpaid": "Unpaid"
+            }
+        },
+        "payment": {
+            "title": "Payment",
+            "description": "Proceed with payment to start the analysis",
+            "summary": "Summary",
+            "name": "Full name",
+            "email": "Email",
+            "price": "Price",
+            "priceDescriptionUS": "YOUR medic REPORT: {{prevPrice}} ONLY {{price}} <br/><br/><b>INCLUDED IN YOUR PERSONALIZED REPORT:</b><br/><ul><li>{{checkIcon}} A clear and detailed table of your results explained simply</li><li>{{checkIcon}} A summary to easily identify the important points</li><li>{{checkIcon}} Tailored, simple recommendations to improve your well-being</li></ul><br><b>{{giftIcon}} + IN ADDITION (offered for a value of {{offerAmount}}):</b><br/><ul><li>{{checkIcon}} A concrete action plan to optimize your daily health</li><li>{{checkIcon}} A list of prepared questions for your next medical consultation</li></ul> <br/><b>{{lockIcon}} 100% Secure Payment ・ {{lightningIcon}} Delivery in Minutes ・ {{thumbsUpIcon}} Your Satisfaction: Our Priority</b> <br/>",
+            "priceDescriptionEU": "YOUR medic REPORT: {{prevPrice}} ONLY {{price}} <br/><br/><b>INCLUDED IN YOUR PERSONALIZED REPORT:</b><br/><ul><li>{{checkIcon}} A detailed table presenting a simplified reading of your results</li><li>{{checkIcon}} A clear synthesis of the key points to remember</li><li>{{checkIcon}} Wellness advice and exploration tracks</li><li>{{checkIcon}} A list of questions to ask your doctor</li><li>{{checkIcon}} Links to quality complementary resources</li></ul><br/><b>{{lockIcon}} 100% Secure Payment ・ {{lightningIcon}} Delivery in Minutes ・ {{thumbsUpIcon}} Your Satisfaction: Our Priority</b> <br/>",
+            "submitUS": "Receive my personalized report now",
+            "submitEU": "Receive my report now",
+            "loading": "Loading...",
+            "back": "Previous",
+            "errors": {
+                "missingInfo": "Missing information. Please start over.",
+                "paymentSession": "An error occurred. Please try again."
+            }
+        },
+        "stripe": {
+            "title": "medic: 1 x AI Report",
+            "description": "Receive a detailed, clear, and fully personalized AI-generated health report in just minutes. This report includes simple explanations for each result, an organized summary by biological function, and wellness advice tailored to your profile. You'll also find a concrete action plan to improve and optimize your health. Take control of your well-being today!"
+        },
+        "paymentSuccess": {
+            "title": "Payment verification",
+            "description": "Please wait while we verify your payment...",
+            "attempt": "Attempt {count}/3",
+            "messages": {
+                "confirmed": "Payment confirmed. Redirecting to the questionnaire...",
+                "missingIds": "Missing payment information",
+                "verificationError": "An error occurred while verifying the payment"
+            }
+        },
+        "survey": {
+            "surveyHeader": {
+                "description": "Please fill in the patient information to receive the AI report",
+                "time": "Time required: < 2 minutes."
+            },
+            "step1": {
+                "title": "",
+                "reason": "Reason for the analysis?",
+                "reasonOtherPlaceholder": "Specify the reason",
+                "sex": "Sex",
+                "submit": "Next",
+                "loading": "Loading...",
+                "back": "Previous",
+                "options": {
+                    "reasons": {
+                        "routine": "Routine health check-up",
+                        "specific": "Chronic disease monitoring",
+                        "prenatal": "Prenatal check-up",
+                        "pregnancy": "Pregnancy monitoring",
+                        "other": "Other"
+                    },
+                    "gender": {
+                        "female": "Female",
+                        "male": "Male"
+                    }
+                },
+                "errors": {
+                    "reason": "Please specify the reason for the analysis",
+                    "gender": "Please select a gender"
+                }
+            },
+            "step2": {
+                "title": "",
+                "description": "Please indicate your measurements",
+                "age": "Age?",
+                "agePlaceholder": "The patient's age",
+                "height": "Height?",
+                "heightPlaceholder": "The patient's height",
+                "weight": "Weight?",
+                "weightPlaceholder": "The patient's weight",
+                "submit": "Next",
+                "loading": "Loading...",
+                "back": "Previous",
+                "errors": {
+                    "age": "Age must be between 0 and 120",
+                    "height": "Height must be between 1 and 280 cm or between 1 and 280 ft/in",
+                    "weight": "Weight must be between 1 and 650 kg or between 1 and 650 lbs"
+                }
+            },
+            "step3": {
+                "title": "",
+                "description": "Please indicate the patient's habits",
+                "smoking": "Tobacco consumption?",
+                "smokingPlaceholder": "Specify tobacco consumption",
+                "alcohol": "Alcohol consumption?",
+                "alcoholPlaceholder": "Specify alcohol consumption",
+                "submit": "Next",
+                "loading": "Loading...",
+                "back": "Previous",
+                "options": {
+                    "smoking": {
+                        "none": "No",
+                        "occasional": "Occasionally",
+                        "moderate": "Between 1 and 5 cigarettes a day",
+                        "heavy": "More than 5 cigarettes a day",
+                        "other": "Other"
+                    },
+                    "alcohol": {
+                        "none": "No",
+                        "occasional": "Occasionally",
+                        "moderate": "Between 1 and 2 glasses a day",
+                        "heavy": "More than 2 glasses a day",
+                        "other": "Other"
+                    }
+                },
+                "errors": {
+                    "smoking": "Please specify tobacco consumption",
+                    "alcohol": "Please specify alcohol consumption"
+                }
+            },
+            "step4": {
+                "title": "",
+                "description": "Please indicate the patient's lifestyle",
+                "activity": "Physical activity?",
+                "activityPlaceholder": "Specify the patient's physical activity",
+                "diet": "Any special diet?",
+                "dietPlaceholder": "Specify the patient's special diet",
+                "submit": "Next",
+                "loading": "Loading...",
+                "back": "Previous",
+                "options": {
+                    "activity": {
+                        "none": "No",
+                        "occasional": "Occasionally",
+                        "moderate": "Less than 150 minutes a week",
+                        "regular": "More than 150 minutes a week",
+                        "other": "Other"
+                    },
+                    "diet": {
+                        "none": "No",
+                        "yes": "Yes"
+                    }
+                },
+                "errors": {
+                    "activity": "Please specify the patient's physical activity",
+                    "diet": "Please specify the patient's special diet"
+                }
+            },
+            "step5": {
+                "title": "",
+                "medicalHistory": "Do you have any medical history?",
+                "medicalHistoryDescription": "e.g: diabetes, hypertension, heart diseases, etc.",
+                "medicalHistoryPlaceholder": "Specify medical history",
+                "familyHistory": "Have any serious illnesses affected your family (parents/siblings)?",
+                "familyHistoryDescription": "e.g: diabetes, hypertension, heart diseases, etc.",
+                "familyHistoryPlaceholder": "Specify family illness history",
+                "submit": "Next",
+                "loading": "Loading...",
+                "back": "Previous",
+                "options": {
+                    "yesNo": {
+                        "none": "No",
+                        "yes": "Yes"
+                    }
+                },
+                "errors": {
+                    "medicalHistory": "Please specify your medical history",
+                    "familyHistory": "Please specify your family illness history"
+                }
+            },
+            "step6": {
+                "title": "",
+                "medications": "Are you currently taking any medications?",
+                "medicationsPlaceholder": "Specify medications",
+                "symptoms": "Are you currently experiencing any symptoms?",
+                "symptomsPlaceholder": "Specify symptoms",
+                "symptomsDescription": "e.g: fatigue, headache, etc",
+                "allergie": "Do you have any allergies?",
+                "allergiePlaceholder": "Specify allergies",
+                "allergies": "Allergies?",
+                "allergiesPlaceholder": "Specify allergies",
+                "submit": "Generate AI report",
+                "loading": "Loading...",
+                "back": "Previous",
+                "options": {
+                    "yesNo": {
+                        "none": "No",
+                        "yes": "Yes"
+                    }
+                },
+                "errors": {
+                    "medications": "Please specify your medications",
+                    "symptoms": "Please specify your symptoms",
+                    "allergie": "Please specify your allergies"
+                }
+            },
+            "errors": {
+                "missingPayment": "Please complete the payment before proceeding",
+                "validation": "Please fill in all required fields",
+                "updateFailed": "Failed to update survey. Please try again.",
+                "missingSurveyId": "Missing survey information"
+            },
+            "success": {
+                "submitting": {
+                    "title": "Submitting the questionnaire...",
+                    "description": "Please wait while we process your answers..."
+                },
+                "title": "Questionnaire completed",
+                "description": "Thank you for completing the questionnaire. Here is a summary of your answers.",
+                "personalInfo": {
+                    "title": "Personal information",
+                    "reason": "Reason",
+                    "age": "Age",
+                    "sex": "Sex",
+                    "height": "Height",
+                    "weight": "Weight"
+                },
+                "lifestyle": {
+                    "title": "Lifestyle",
+                    "smoking": "Tobacco consumption",
+                    "alcohol": "Alcohol consumption",
+                    "activity": "Physical activity",
+                    "diet": "Diet"
+                },
+                "health": {
+                    "title": "Health",
+                    "medicalHistory": "Medical history",
+                    "familyHistory": "Family history",
+                    "medications": "Medications",
+                    "symptoms": "Symptoms",
+                    "allergie": "Allergies"
+                },
+                "nextStep": "Next",
+                "nextStepDescription": "The analysis of the information is in progress. Your medic report will be sent to you by email in a few minutes.",
+                "submit": "Back to the site",
+                "submit2": "Back",
+                "errors": {
+                    "missingIds": "Missing payment information",
+                    "missingData": "Missing questionnaire data",
+                    "missingPersonalInfo": "Missing personal information",
+                    "submission": "An error occurred during submission. Please try again."
+                },
+                "messages": {
+                    "success": "Questionnaire submitted successfully!"
+                }
+            }
+        }
+    },
+    "animalAnalysis": {
+        "header": {
+            "title": "Please complete the animal information to receive the AI report",
+            "timeLabel": "Time needed: ",
+            "time": "2 minutes"
+        },
+        "modal": {
+            "title": "Existing session detected",
+            "description": "We detected an ongoing analysis. Would you like to resume where you left off or start a new analysis?",
+            "newAnalysis": "New analysis",
+            "resume": "Resume"
+        },
+        "pdf": {
+            "title": "Add your veterinary analysis in PDF format.",
+            "drag": "Choose a file or drag it here",
+            "upload": "or click to select",
+            "change": "Change file",
+            "passwordLabel": "If the PDF file is protected, enter the password",
+            "passwordDescription": "If not, click 'Next'.",
+            "passwordPlaceholder": "Password (optional)",
+            "submit": "Next",
+            "loading": "Loading...",
+            "errors": {
+                "selectFile": "Please select a PDF file",
+                "reupload": "Please upload the PDF file again",
+                "processing": "An error occurred while processing the PDF. Please try again.",
+                "passwordRequired": "This PDF is password protected. Please enter the password.",
+                "wrongPassword": "The password entered is incorrect. Please try again."
+            }
+        },
+        "personalInfo": {
+            "title": "Personal Information",
+            "description": "Please complete your personal information",
+            "firstname": "First name",
+            "firstnameDescription": "We ask for the owner's first name to locate and remove it from the file before processing the data.",
+            "lastname": "Last name",
+            "lastnameDescription": "We ask for the owner's last name to locate and remove it from the file before processing the data.",
+            "email": "Email",
+            "emailDescription": "We send the AI report by email.",
+            "confirmEmail": "Email confirmation",
+            "confirmEmailDescription": "Please confirm your email address to ensure you receive the AI report.",
+            "confirm1": "I confirm that I am over 18 years old, that I accept your ",
+            "confirm2": "and that I have read your ",
+            "terms": "terms of use",
+            "privacy": "privacy policy",
+            "urlTerms": "https://aidiagme.com//terms-of-use/",
+            "urlPrivacy": "https://aidiagme.com/privacy-policy/",
+            "no": "No",
+            "yes": "Yes",
+            "termsDescription": "Please read and accept our terms of use and privacy policy to continue.",
+            "submit": "Next",
+            "loading": "Loading...",
+            "back": "Previous",
+            "errors": {
+                "emailMismatch": "Email addresses do not match",
+                "termsRequired": "You must accept to continue",
+                "createSurvey": "An error occurred. Please try again.",
+                "passwordRequired": "The loaded file needs a password. Please enter it in the dedicated field before clicking 'Next'.",
+                "missingPdf": "Please upload your PDF file first"
+            },
+            "resumeDialog": {
+                "title": "Resume analysis",
+                "description": "We found ongoing analyses with your email. Would you like to resume one or start a new one?",
+                "resume": "Resume selected analysis",
+                "newSurvey": "Start a new analysis",
+                "date": "Creation date",
+                "status": "Status",
+                "payment": "Payment status",
+                "inProgress": "In progress",
+                "pending": "Pending",
+                "paid": "Paid",
+                "unpaid": "Unpaid"
+            }
+        },
+        "payment": {
+            "title": "Payment",
+            "description": "Proceed with payment to start the analysis",
+            "summary": "Summary",
+            "name": "First and last name",
+            "email": "Email",
+            "price": "Price",
+            "priceDescription": "For only <b>7.90 €</b>, get a detailed, clear and personalized report on your animal's health that includes:<br/><br/>- A detailed table presenting a simplified and thorough reading of your animal's veterinary results.<br/>- A clear and concise summary of the data in key points.<br/>- Personalized wellness advice, tailored to your profile.<br/>- A concrete action plan to improve and optimize your health.<br/>- A list of relevant follow-up questions to ask your veterinarian.",
+            "submit": "Understand my animal's health now",
+            "loading": "Loading...",
+            "back": "Previous",
+            "errors": {
+                "missingInfo": "Missing information. Please start over.",
+                "paymentSession": "An error occurred. Please try again."
+            }
+        },
+        "stripe": {
+            "title": "medic: 1 x AI Report",
+            "description": "Receive in minutes a detailed, clear and fully personalized AI report on your animal's health. This report includes simple explanations for each result, a summary organized by biological function, and wellness advice tailored to your profile. You'll also find a concrete action plan to improve and optimize your animal's health. Take control of your animal's health now!"
+        },
+        "paymentSuccess": {
+            "title": "Payment verification",
+            "description": "Please wait while we verify your payment...",
+            "attempt": "Attempt {count}/3",
+            "messages": {
+                "confirmed": "Payment confirmed. Redirecting to questionnaire...",
+                "missingIds": "Missing payment information",
+                "verificationError": "An error occurred while verifying the payment"
+            }
+        },
+        "survey": {
+            "surveyHeader": {
+                "description": "Please complete the animal information to receive the AI report",
+                "time": "Time needed: < 2 minutes."
+            },
+            "step1": {
+                "title": "",
+                "description": "Please indicate the animal's information",
+                "animal": "What is the animal?",
+                "animalPlaceholder": "Ex: Dog, Cat, etc.",
+                "race": "Breed?",
+                "racePlaceholder": "Ex: Labrador, Persian, etc.",
+                "submit": "Next",
+                "loading": "Loading...",
+                "back": "Previous",
+                "options": {
+                    "animal": {
+                        "dog": "Dog",
+                        "cat": "Cat",
+                        "other": "Other"
+                    }
+                },
+                "errors": {
+                    "animal": "Please select an animal",
+                    "race": "Please specify a breed"
+                }
+            },
+            "step2": {
+                "title": "",
+                "reason": "Reason for analysis?",
+                "reasonOtherPlaceholder": "Specify the reason",
+                "sex": "Sex?",
+                "sexOtherPlaceholder": "Specify the sex",
+                "submit": "Next",
+                "loading": "Loading...",
+                "back": "Previous",
+                "options": {
+                    "reasons": {
+                        "routine": "Routine health check",
+                        "symptoms": "Symptom investigation",
+                        "disease": "Disease diagnosis",
+                        "treatment": "Treatment follow-up",
+                        "emergency": "Emergency evaluation",
+                        "other": "Other"
+                    },
+                    "sex": {
+                        "nonSpayedFemale": "Female (not spayed)",
+                        "spayedFemale": "Female (spayed)",
+                        "nonNeuteredMale": "Male (not neutered)",
+                        "neuteredMale": "Male (neutered)",
+                        "other": "Other"
+                    }
+                },
+                "errors": {
+                    "reason": "Please specify the reason for analysis",
+                    "sex": "Please select a sex"
+                }
+            },
+            "step3": {
+                "title": "",
+                "description": "Please indicate the animal's measurements",
+                "age": "Age?",
+                "agePlaceholder": "The animal's age",
+                "weight": "Weight?",
+                "weightPlaceholder": "The animal's weight",
+                "submit": "Next",
+                "loading": "Loading...",
+                "back": "Previous",
+                "errors": {
+                    "age": "Age must be between 0 and 120 years",
+                    "weight": "Weight must be between 1 and 650 kg or between 1 and 650 lbs"
+                }
+            },
+            "step4": {
+                "title": "",
+                "lifestyle": "Lifestyle?",
+                "lifestyleDescription": "Please indicate the animal's lifestyle",
+                "activity": "Activity level?",
+                "activityPlaceholder": "Specify the animal's activity level",
+                "diet": "Diet?",
+                "dietPlaceholder": "Specify the animal's diet",
+                "submit": "Next",
+                "loading": "Loading...",
+                "back": "Previous",
+                "options": {
+                    "lifestyle": {
+                        "indoor": "Exclusively indoor",
+                        "mixed": "Mixed indoor/outdoor",
+                        "outdoor": "Mainly outdoor",
+                        "other": "Other"
+                    },
+                    "activity": {
+                        "sedentary": "Sedentary",
+                        "moderate": "Moderately active",
+                        "active": "Very active",
+                        "work": "Working/sporting animal",
+                        "other": "Other"
+                    },
+                    "diet": {
+                        "none": "No",
+                        "yes": "Yes"
+                    }
+                },
+                "errors": {
+                    "lifestyle": "Please select a lifestyle",
+                    "activity": "Please select an activity level",
+                    "diet": "Please select a diet"
+                }
+            },
+            "step5": {
+                "title": "",
+                "medicalHistory": "Medical history?",
+                "medicalHistoryDescription": "Please indicate the animal's medical history",
+                "medicalHistoryPlaceholder": "Specify medical history",
+                "submit": "Next",
+                "loading": "Loading...",
+                "back": "Previous",
+                "options": {
+                    "yesNo": {
+                        "none": "No",
+                        "yes": "Yes"
+                    }
+                },
+                "errors": {
+                    "medicalHistory": "Please specify medical history"
+                }
+            },
+            "step6": {
+                "title": "",
+                "medications": "Current medications?",
+                "medicationsPlaceholder": "Specify medications",
+                "symptoms": "Current symptoms?",
+                "symptomsPlaceholder": "Specify symptoms",
+                "symptomsDescription": "e.g: fatigue, headache, etc",
+                "allergies": "Allergies?",
+                "allergiesPlaceholder": "Specify allergies",
+                "allergie": "Do you have any allergies?",
+                "allergiePlaceholder": "Specify allergies",
+                "submit": "Generate AI report",
+                "loading": "Loading...",
+                "back": "Previous",
+                "options": {
+                    "yesNo": {
+                        "none": "No",
+                        "yes": "Yes"
+                    }
+                },
+                "errors": {
+                    "medications": "Please specify medications",
+                    "symptoms": "Please specify symptoms",
+                    "allergie": "Please specify allergies"
+                }
+            },
+            "errors": {
+                "missingPayment": "Please complete payment to continue.",
+                "validation": "Please fill in all required fields.",
+                "updateFailed": "Failed to update questionnaire. Please try again.",
+                "missingSurveyId": "Missing survey information"
+            },
+            "success": {
+                "submitting": {
+                    "title": "Submitting questionnaire...",
+                    "description": "Please wait while we process your answers..."
+                },
+                "title": "Questionnaire completed",
+                "description": "Thank you for completing the questionnaire. Here's a summary of your answers.",
+                "personalInfo": {
+                    "title": "Personal Information",
+                    "animal": "Animal",
+                    "race": "Breed",
+                    "reason": "Reason",
+                    "age": "Age",
+                    "sex": "Sex",
+                    "weight": "Weight"
+                },
+                "lifestyle": {
+                    "title": "Lifestyle",
+                    "lifestyle": "Lifestyle",
+                    "activity": "Activity level",
+                    "diet": "Diet"
+                },
+                "health": {
+                    "title": "Health",
+                    "medicalHistory": "Medical history",
+                    "familyHistory": "Family history",
+                    "medications": "Medications",
+                    "symptoms": "Symptoms",
+                    "allergie": "Allergies"
+                },
+                "nextStep": "Next step",
+                "nextStepDescription": "Information analysis is in progress. Your medic report will be sent to you by email in a few minutes.",
+                "submit": "Back to site",
+                "errors": {
+                    "missingIds": "Missing payment information",
+                    "missingData": "Missing questionnaire data",
+                    "missingPersonalInfo": "Missing personal information",
+                    "submission": "An error occurred during submission. Please try again."
+                },
+                "messages": {
+                    "success": "Questionnaire submitted successfully!"
+                }
+            }
+        }
+    },
+    "account": {
+        "page": {
+            "title": "Account",
+            "description": "Manage your account settings and profile information."
+        },
+        "profile": {
+            "title": "Profile Information",
+            "description": "Update your basic profile information",
+            "name": "Name",
+            "namePlaceholder": "John Doe",
+            "email": "Email",
+            "emailPlaceholder": "john@example.com",
+            "saveChanges": "Save Profile Changes",
+            "saving": "Saving..."
+        },
+        "password": {
+            "title": "Password Settings",
+            "description": "Change your password. All fields are required when changing password.",
+            "currentPassword": "Current Password",
+            "newPassword": "New Password",
+            "confirmPassword": "Confirm New Password",
+            "passwordPlaceholder": "••••••••",
+            "saveChanges": "Save Password Changes",
+            "saving": "Saving...",
+            "errors": {
+                "incorrectPassword": "Current password is incorrect"
+            }
+        },
+        "messages": {
+            "profileSuccess": "Profile updated successfully",
+            "profileError": "Failed to update profile",
+            "passwordSuccess": "Password updated successfully",
+            "passwordError": "Failed to update password"
+        },
+        "validation": {
+            "nameRequired": "Name is required",
+            "invalidEmail": "Invalid email address",
+            "currentPasswordRequired": "Current password is required",
+            "newPasswordRequired": "Password must be at least 8 characters",
+            "confirmPasswordRequired": "Please confirm your password",
+            "passwordsDontMatch": "Passwords don't match"
+        }
+    },
+    "adminPrompt": {
+        "page": {
+            "title": "Admin Prompt"
+        },
+        "form": {
+            "prompt": "Prompt",
+            "name": "Name",
+            "submit": "Submit",
+            "submitting": "Submitting...",
+            "validation": {
+                "promptRequired": "Prompt is required",
+                "nameRequired": "Name is required"
+            },
+            "messages": {
+                "success": "Survey submitted successfully!",
+                "error": "Failed to submit survey"
+            }
+        }
+    },
+    "adminUsers": {
+        "page": {
+            "title": "Users",
+            "description": "Here's a list of all users"
+        },
+        "table": {
+            "search": "Search by name or email...",
+            "columns": "Columns",
+            "noResults": "No results.",
+            "select": {
+                "all": "Select all",
+                "row": "Select row"
+            },
+            "pagination": {
+                "page": "Page {page} of {total}",
+                "selected": "{selected} of {total} row(s) selected.",
+                "firstPage": "Go to first page",
+                "previousPage": "Go to previous page",
+                "nextPage": "Go to next page",
+                "lastPage": "Go to last page"
+            },
+            "headers": {
+                "name": "Name",
+                "email": "Email",
+                "role": "Role",
+                "status": "Status",
+                "joined": "Joined"
+            },
+            "cells": {
+                "noName": "No name",
+                "verified": "Verified",
+                "unverified": "Unverified"
+            },
+            "actions": {
+                "title": "Actions",
+                "copyId": "Copy user ID",
+                "viewDetails": "View user details",
+                "edit": "Edit user"
+            },
+            "messages": {
+                "idCopied": "Copied user ID to clipboard",
+                "idCopyFailed": "Failed to copy user ID to clipboard"
+            }
+        }
+    },
+    "adminDashboard": {
+        "page": {
+            "title": "Dashboard",
+            "description": "Admin dashboard with analytics and monitoring"
+        },
+        "cards": {
+            "totalUsers": "Total Users",
+            "totalSurveys": "Total Surveys",
+            "completedSurveys": "Completed Surveys",
+            "paidSurveys": "Paid Surveys"
+        },
+        "lastUpdated": "Last updated: {time}",
+        "seeAll": "See All",
+        "timeFormat": {
+            "minutesAgo": "{count} minutes ago",
+            "minuteAgo": "1 minute ago",
+            "hoursAgo": "{count} hours ago",
+            "hourAgo": "1 hour ago",
+            "daysAgo": "{count} days ago",
+            "dayAgo": "1 day ago",
+            "justNow": "just now"
+        },
+        "toasts": {
+            "interruptSuccess": "Treatment process interrupted successfully",
+            "interruptError": "Failed to interrupt treatment",
+            "retrySuccess": "Treatment process restarted successfully",
+            "retryError": "Failed to restart treatment",
+            "emailSuccess": "Email sent successfully to user",
+            "emailError": "Failed to send email",
+            "generalError": "An error occurred",
+            "autoFailed": "{count} stuck survey(s) automatically marked as failed"
+        },
+        "charts": {
+            "surveyOverview": {
+                "title": "Survey Overview",
+                "description": "Number of surveys created in the last 30 days"
+            },
+            "userRoles": {
+                "title": "User Roles",
+                "description": "Distribution of users by role"
+            },
+            "recentSurveys": {
+                "title": "Recent Surveys",
+                "description": "Latest 5 surveys submitted",
+                "pdfViewer": {
+                    "title": "Survey Results PDF",
+                    "description": "View the generated PDF for this survey."
+                },
+                "actions": {
+                    "viewPdf": "View PDF",
+                    "sendEmail": "Send email to user",
+                    "interruptAnalysis": "Interrupt analysis",
+                    "retryAnalysis": "Retry analysis",
+                    "analysisInProgress": "Analysis in progress",
+                    "analysisStuck": "Analysis appears stuck. Click to restart."
+                },
+                "table": {
+                    "headers": {
+                        "user": "User",
+                        "surveyId": "Survey ID",
+                        "status": "Status",
+                        "paymentStatus": "Payment Status",
+                        "created": "Created",
+                        "actions": "Actions"
+                    },
+                    "status": {
+                        "pending": "Pending",
+                        "in_progress": "In Progress",
+                        "in_traitment": "In Treatment",
+                        "completed": "Completed",
+                        "failed": "Failed",
+                        "unknown": "Unknown"
+                    },
+                    "paymentStatus": {
+                        "paid": "Paid",
+                        "unpaid": "Unpaid",
+                        "failed": "Failed"
+                    },
+                    "unknown": "Unknown",
+                    "noResults": "No results found."
+                }
+            },
+            "surveyStatus": {
+                "title": "Survey Status",
+                "description": "Distribution of surveys by status"
+            }
+        }
+    },
+    "recentActivities": {
+        "page": {
+            "title": "Recent Activities",
+            "description": "Overview of your recent activities on the platform.",
+            "noActivities": {
+                "title": "No Recent Activity",
+                "description": "You haven't performed any actions yet. New activities will appear here."
+            },
+            "survey": {
+                "id": "Survey ID: {id}",
+                "reason": "Reason: {reason}",
+                "created": "Created {time}"
+            },
+            "document": {
+                "title": "Document Activity",
+                "uploaded": "Uploaded",
+                "deleted": "Deleted",
+                "deletedTitle": "Document Deleted",
+                "defaultName": "Untitled Document"
+            }
+        }
+    },
+    "analysis": {
+        "page": {
+            "title": "AI Report",
+            "description": "Launch and view your AI reports",
+            "filters": {
+                "search": "Search by ID, name, or reason...",
+                "status": {
+                    "all": "All Statuses",
+                    "label": "Status"
+                }
+            },
+            "launchAnalysis": {
+                "title": "Launch AI Analysis",
+                "description": "Launch a new AI analysis to get personalized health information."
+            },
+            "noAnalysis": {
+                "title": "No AI reports generated",
+                "description": "You haven't submitted any lab analysis yet.",
+                "action": "Generate a new AI report"
+            },
+            "survey": {
+                "id": "Analysis #{id}",
+                "created": "Submitted {time}",
+                "reason": "Reason: {reason}",
+                "status": {
+                    "completed": "Completed",
+                    "pending": "Pending",
+                    "in_progress": "In Progress",
+                    "in_traitment": "Processing",
+                    "failed": "Failed"
+                },
+                "patientInfo": {
+                    "title": "Patient Information",
+                    "name": "Name",
+                    "age": "Age",
+                    "sex": "Sex",
+                    "height": "Height",
+                    "weight": "Weight"
+                },
+                "lifestyle": {
+                    "title": "Lifestyle Information",
+                    "smoking": "Smoking",
+                    "alcohol": "Alcohol",
+                    "activity": "Physical Activity",
+                    "diet": "Diet"
+                },
+                "medicalHistory": {
+                    "title": "Medical History",
+                    "personal": "Personal History",
+                    "family": "Family History",
+                    "medications": "Current Medications",
+                    "symptoms": "Current Symptoms",
+                    "allergie": "Allergies"
+                },
+                "files": {
+                    "title": "Documents",
+                    "original": "Lab test",
+                    "result": "AI Report"
+                },
+                "viewDetails": "View Full Analysis",
+                "markerGrid": {
+                    "title": "Markers",
+                    "back": "Back to Analysis",
+                    "filter": {
+                        "all": "All",
+                        "normal": "Normal",
+                        "warning": "To monitor",
+                        "alert": "Requires medical follow-up",
+                        "attention": "To monitor",
+                        "excellent": "Excellent"
+                    },
+                    "result": "Result",
+                    "reference": "Reference",
+                    "definition": "Definition",
+                    "status": "Status",
+                    "interpretation": "Interpretation",
+                    "viewAllMarkers": "Markers",
+                    "noData": "No data available"
+                },
+                "synthesisList": {
+                    "title": "Interpretations Summary",
+                    "back": "Back to Analyses",
+                    "filter": {
+                        "all": "All",
+                        "normal": "Normal",
+                        "warning": "To monitor",
+                        "alert": "Requires medical follow-up",
+                        "attention": "To monitor",
+                        "excellent": "Excellent"
+                    }
+                },
+                "wellnessAdviceList": {
+                    "title": "Wellness Advice",
+                    "back": "Back to Analyses"
+                },
+                "actionPlanList": {
+                    "title": "Action Plan",
+                    "back": "Back to Analyses",
+                    "priority": "Priority",
+                    "priorities": {
+                        "high": "High",
+                        "medium": "Medium",
+                        "low": "Low"
+                    },
+                    "action": "Actions",
+                    "details": "Details",
+                    "healthGoals": "Health Goals"
+                },
+                "doctorQuestionsList": {
+                    "title": "Questions for your doctor",
+                    "back": "Back to Analyses"
+                }
+            }
+        }
+    },
+    "pdf": {
+        "profil": {
+            "title": "Patient profile",
+            "reason": "Reason for analysis",
+            "sex": "Sex",
+            "age": "Age",
+            "height": "Height",
+            "weight": "Weight",
+            "tobacco": "Tobacco use",
+            "alcohol": "Alcohol use",
+            "activity": "Physical activity",
+            "diet": "Specific dietary regimen",
+            "medical_history": "Personal medical history",
+            "family_history": "Family medical history",
+            "medications": "Current medications",
+            "symptoms": "Current symptoms",
+            "allergy": "Allergy",
+            "years": "years"
+        },
+        "status": {
+            "normal": "Normal",
+            "warning": "To monitor",
+            "alert": "Requires medical follow-up",
+            "attention": "To monitor",
+            "excellent": "Excellent"
+        },
+        "priority": {
+            "high": "High",
+            "medium": "Medium",
+            "low": "Low"
+        },
+        "animal_profile": {
+            "title": "Animal profile",
+            "animal": "Animal type",
+            "race": "Breed",
+            "reason": "Reason for analysis",
+            "sex": "Sex",
+            "age": "Age",
+            "weight": "Weight",
+            "lifestyle": "Lifestyle",
+            "activity": "Activity level",
+            "diet": "Specific dietary regimen",
+            "medical_history": "Medical history",
+            "medications": "Current medications",
+            "symptoms": "Current symptoms",
+            "allergies": "Allergies",
+            "years": "years"
+        }
+    },
+    "adminPrompts": {
+        "page": {
+            "title": "Prompts Management",
+            "description": "View and manage all prompts in the system.",
+            "new": "New Prompt",
+            "edit": "Edit Prompt",
+            "back": "Back to Prompts"
+        },
+        "form": {
+            "newTitle": "Create New Prompt",
+            "editTitle": "Edit Prompt",
+            "name": "Name",
+            "language": "Language",
+            "type": "Type",
+            "content": "Content",
+            "format": "Format",
+            "submit": "Save Prompt",
+            "submitting": "Saving...",
+            "cancel": "Cancel",
+            "create": "Create Prompt",
+            "update": "Update Prompt",
+            "languages": {
+                "en-us": "English (US)",
+                "en-gb": "English (UK)",
+                "fr-fr": "French",
+                "es-es": "Spanish",
+                "it-it": "Italian",
+                "pt-pt": "Portuguese"
+            },
+            "validation": {
+                "nameRequired": "Name is required",
+                "languageRequired": "Language is required",
+                "typeRequired": "Type is required",
+                "contentRequired": "Content is required",
+                "formatRequired": "Format is required"
+            },
+            "messages": {
+                "success": "Prompt saved successfully",
+                "error": "Failed to save prompt"
+            }
+        },
+        "preview": {
+            "copySuccess": "Content copied to clipboard",
+            "copySelected": "Content selected. Press Ctrl+C to copy",
+            "copyFailed": "Failed to copy content",
+            "noContent": "No content available to copy",
+            "lastUpdated": "Last updated by:"
+        },
+        "table": {
+            "name": "Name",
+            "language": "Language",
+            "type": "Type",
+            "updatedAt": "Last Updated",
+            "actions": "Actions",
+            "noPrompts": "No prompts found",
+            "search": "Search prompts...",
+            "filterByType": "Filter by type",
+            "allTypes": "All types",
+            "columns": "Columns",
+            "noResults": "No results found.",
+            "pagination": {
+                "showing": "Showing",
+                "of": "of",
+                "results": "results",
+                "previous": "Previous",
+                "next": "Next",
+                "rowsPerPage": "Rows per page",
+                "firstPage": "Go to first page",
+                "previousPage": "Go to previous page",
+                "nextPage": "Go to next page",
+                "lastPage": "Go to last page",
+                "page": "Page {page} of {total}",
+                "rowsPerPageOptions": {
+                    "10": "10",
+                    "20": "20",
+                    "30": "30",
+                    "40": "40",
+                    "50": "50"
+                }
+            }
+        },
+        "actions": {
+            "view": "Copy ID",
+            "edit": "Edit",
+            "delete": "Delete",
+            "history": "History",
+            "new": "New Prompt",
+            "copyContent": "Copy Content",
+            "close": "Close"
+        },
+        "history": {
+            "title": "Prompt History",
+            "back": "Back to Prompts",
+            "showMore": "Show More",
+            "showLess": "Show Less"
+        },
+        "messages": {
+            "deleteConfirmation": "Are you sure you want to delete this prompt? This action cannot be undone.",
+            "deleteError": "Failed to delete prompt. Please try again.",
+            "deleteSuccess": "Prompt deleted successfully",
+            "idCopied": "ID copied to clipboard",
+            "copyFailed": "Failed to copy ID to clipboard",
+            "deleteTitle": "Delete Prompt",
+            "cancel": "Cancel",
+            "delete": "Delete",
+            "contentCopied": "Prompt content copied to clipboard"
+        }
+    },
+    "adminAIConfigs": {
+        "page": {
+            "title": "AI Configuration Management",
+            "description": "Manage AI provider configurations and settings"
+        },
+        "actions": {
+            "new": "New Configuration",
+            "edit": "Edit Configuration",
+            "delete": "Delete Configuration"
+        },
+        "table": {
+            "providerName": "Provider Name",
+            "modelName": "Model Name",
+            "description": "Description",
+            "isActive": "Active",
+            "createdAt": "Created Date",
+            "search": "Search configurations...",
+            "noResults": "No configurations found.",
+            "totalItems": "{count} configurations total",
+            "previous": "Previous",
+            "next": "Next"
+        },
+        "form": {
+            "providerNamePlaceholder": "e.g. Anthropic, OpenAI",
+            "modelNamePlaceholder": "e.g. claude-3-opus-20240229",
+            "descriptionPlaceholder": "Optional description or notes",
+            "apiKeyLabel": "API Key",
+            "apiKeyPlaceholder": "Enter your API key",
+            "allFieldsRequired": "All fields are required except description",
+            "updating": "Updating...",
+            "creating": "Creating..."
+        },
+        "messages": {
+            "toggleSuccess": "Configuration status updated successfully",
+            "toggleError": "Failed to update configuration status",
+            "deleteSuccess": "Configuration deleted successfully",
+            "deleteError": "Failed to delete configuration. Please try again.",
+            "deleteConfirmation": "Are you sure you want to delete this configuration? This action cannot be undone.",
+            "deleteTitle": "Delete Configuration",
+            "cancel": "Cancel",
+            "delete": "Delete",
+            "updateSuccess": "Configuration updated successfully",
+            "updateError": "Failed to update configuration",
+            "createSuccess": "Configuration created successfully",
+            "createError": "Failed to create configuration",
+            "configurationEnabled": "enabled",
+            "configurationDisabled": "disabled",
+            "noDescription": "No description",
+            "deleting": "Deleting..."
+        }
+    },
+    "adminOpenRouterConfigs": {
+        "page": {
+            "title": "OpenRouter Configuration",
+            "description": "Manage OpenRouter settings and model fallback rankings."
+        },
+        "tabs": {
+            "aiProviders": "AI Providers",
+            "openRouter": "OpenRouter"
+        },
+        "sections": {
+            "aiProvidersSubtitle": "Manage traditional AI provider configurations (Claude, Gemini, etc.)"
+        },
+        "actions": {
+            "new": "New OpenRouter Config",
+            "edit": "Edit Configuration",
+            "delete": "Delete Configuration",
+            "addModel": "Add Model",
+            "removeModel": "Remove Model"
+        },
+        "table": {
+            "description": "Description",
+            "isEnabled": "Enabled",
+            "modelCount": "Models",
+            "createdAt": "Created Date",
+            "search": "Search configurations...",
+            "noResults": "No OpenRouter configurations found.",
+            "totalItems": "{count} configurations total",
+            "noOpenRouterConfig": "No OpenRouter configuration found. Create one to get started.",
+            "noOpenRouterConfigSubtext": "Create one to get started.",
+            "moreModels": "more"
+        },
+        "form": {
+            "apiKey": "OpenRouter API Key",
+            "description": "Description (Optional)",
+            "isEnabled": "Enable OpenRouter",
+            "modelRankings": "Model Rankings",
+            "modelName": "Model Name",
+            "rank": "Priority Rank",
+            "apiKeyPlaceholder": "Enter your OpenRouter API key",
+            "descriptionPlaceholder": "Optional description for this configuration",
+            "modelNamePlaceholder": "e.g., openai/gpt-4o, anthropic/claude-3-opus",
+            "rankPlaceholder": "1 = highest priority",
+            "apiKeyRequired": "API key is required",
+            "atLeastOneModelRequired": "At least one model is required",
+            "failedToSave": "Failed to save configuration",
+            "invalidApiKey": "Invalid API key. Please check your OpenRouter API key.",
+            "apiKeyAccessDenied": "API key access denied. Please verify your key permissions.",
+            "tooManyRequests": "Too many requests. Please try again in a moment.",
+            "unableToVerifyApiKey": "Unable to verify API key. Please try again.",
+            "failedToValidateApiKey": "Failed to validate API key. Please check your internet connection."
+        },
+        "modelRankings": {
+            "title": "Model Fallback Rankings",
+            "description": "Configure the order in which models should be tried. Lower rank numbers have higher priority.",
+            "addModel": "Add Model",
+            "removeModel": "Remove",
+            "moveUp": "Move Up",
+            "moveDown": "Move Down"
+        },
+        "messages": {
+            "createSuccess": "OpenRouter configuration created successfully",
+            "updateSuccess": "OpenRouter configuration updated successfully",
+            "deleteSuccess": "OpenRouter configuration deleted successfully",
+            "deleteConfirmation": "Are you sure you want to delete this OpenRouter configuration? This action cannot be undone.",
+            "deleteError": "Failed to delete configuration. Please try again.",
+            "cancel": "Cancel",
+            "delete": "Delete",
+            "enabledInfo": "When OpenRouter is enabled, it will be used instead of traditional AI providers.",
+            "modelRankingError": "Each model must have a unique rank value.",
+            "atLeastOneModel": "At least one model ranking is required.",
+            "deleteTitle": "Delete OpenRouter Configuration",
+            "deleting": "Deleting...",
+            "configurationEnabled": "enabled",
+            "configurationDisabled": "disabled",
+            "failedToUpdateStatus": "Failed to update configuration status"
+        }
+    },
+    "comingSoon": {
+        "title": "Coming Soon!",
+        "connectedObjects": {
+            "message": "The connected objects feature is under development and will be available soon."
+        },
+        "personalityTests": {
+            "message": "The personality tests feature is under development and will be available soon."
+        }
+    },
+    "common": {
+        "backButton": "Back",
+        "cancelButton": "Cancel"
+    },
+    "user_documents_page": {
+        "title": "Document Portal",
+        "subtitle": "Manage and organize all your medical documents in one place.",
+        "addDocumentButton": "Add Document",
+        "searchPlaceholder": "Search documents...",
+        "medicalReports": "Medical Reports",
+        "medicalReportsDescription": "Consultation summaries, specialist reports, hospital discharge summaries, progress notes, general medical examinations.",
+        "prescriptions": "Prescriptions",
+        "prescriptionsDescription": "Medical prescriptions (current and past), renewal information.",
+        "medicalImaging": "Medical Imaging",
+        "medicalImagingDescription": "X-ray reports, MRI reports, CT scan reports, ultrasound reports. (Potentially access to DICOM images).",
+        "labResults": "Lab Results",
+        "labResultsDescription": "Lab test results (blood tests, urine tests, biopsies, etc.).",
+        "medicalCertificates": "Medical Certificates",
+        "medicalCertificatesDescription": "Medical certificates for work/school (sick notes, doctor's notes), fitness certificates, attestations. Insurance Documents, Insurance cards, summary of benefits, Explanation of Benefits (EOBs), policy documents, correspondence with insurer.",
+        "medicalBills": "Medical Bills",
+        "medicalBillsDescription": "Bills from doctors, hospitals, labs, and other healthcare providers.",
+        "immunizationRecords": "Immunization Records",
+        "immunizationRecordsDescription": "Immunization records, proof of vaccination.",
+        "referralLetters": "Referral Letters",
+        "referralLettersDescription": "Referral letters from primary care physicians to specialists.",
+        "otherDocuments": "Other Documents",
+        "otherDocumentsDescription": "Living wills, advance directives, healthcare power of attorney documents.",
+        "allCategories": "All Documents",
+        "allCategoriesDescription": "View all your documents across all categories.",
+        "categoryPageTitle": "{categoryName} Documents",
+        "noDocumentsInCategory": "No documents in this category yet.",
+        "noDocumentsInSystem": "You haven't uploaded any documents yet. Click 'Add Document' to get started.",
+        "uploadDate": "Uploaded on {date}",
+        "fileType": "File Type",
+        "fileSize": "Size",
+        "documentName": "Document Name",
+        "addDocumentModalTitle": "Add New Document",
+        "selectCategory": "Select a category",
+        "selectFile": "Select a file",
+        "fileInputPlaceholder": "Click to choose or drag and drop",
+        "uploading": "Uploading...",
+        "uploadSuccess": "Document uploaded successfully!",
+        "uploadError": "Failed to upload document. Please try again.",
+        "viewAction": "Preview",
+        "downloadAction": "Download",
+        "deleteAction": "Delete",
+        "confirmDeleteTitle": "Confirm Deletion",
+        "confirmDeleteMessage": "Are you sure you want to delete this document? This action cannot be undone.",
+        "errorDeletingFile": "Error deleting document.",
+        "successDelete": "Document deleted successfully.",
+        "loading": "Loading...",
+        "actionsMenu": "Actions",
+        "viewAllInCategory": "View All",
+        "documentSingular": "document",
+        "documentPlural": "documents",
+        "noSearchResultsTitle": "No Results Found",
+        "noSearchResultsDetail": "No documents matched your search criteria for \"{searchTerm}\". Try using different keywords or check for typos.",
+        "passwordLabel": "PDF Password (if protected)",
+        "passwordDescription": "If your PDF is password-protected, enter the password here.",
+        "passwordPlaceholder": "Enter PDF password (optional)",
+        "passwordRequired": "This PDF requires a password. Please enter the password.",
+        "passwordIncorrect": "The password entered is incorrect. Please try again.",
+        "passwordValidationFailed": "Failed to validate PDF password",
+        "pdfViewerTitle": "PDF Viewer",
+        "pdfViewerLoading": "Loading PDF...",
+        "pdfViewerError": "Error loading PDF:",
+        "pdfViewerOf": "of"
+    },
+    "admin_dashboard_page": {
+        "page": {
+            "title": "Dashboard",
+            "description": "Admin dashboard with analytics and monitoring"
+        },
+        "cards": {
+            "totalUsers": "Total Users",
+            "totalSurveys": "Total Surveys",
+            "completedSurveys": "Completed Surveys",
+            "paidSurveys": "Paid Surveys"
+        },
+        "lastUpdated": "Last updated: {time}",
+        "seeAll": "See All",
+        "timeFormat": {
+            "minutesAgo": "{count} minutes ago",
+            "minuteAgo": "1 minute ago",
+            "hoursAgo": "{count} hours ago",
+            "hourAgo": "1 hour ago",
+            "daysAgo": "{count} days ago",
+            "dayAgo": "1 day ago",
+            "justNow": "just now"
+        },
+        "toasts": {
+            "interruptSuccess": "Treatment process interrupted successfully",
+            "interruptError": "Failed to interrupt treatment",
+            "retrySuccess": "Treatment process restarted successfully",
+            "retryError": "Failed to restart treatment",
+            "emailSuccess": "Email sent successfully to user",
+            "emailError": "Failed to send email",
+            "generalError": "An error occurred",
+            "autoFailed": "{count} stuck survey(s) automatically marked as failed"
+        },
+        "charts": {
+            "surveyOverview": {
+                "title": "Survey Overview",
+                "description": "Number of surveys created in the last 30 days"
+            },
+            "userRoles": {
+                "title": "User Roles",
+                "description": "Distribution of users by role"
+            },
+            "recentSurveys": {
+                "title": "Recent Surveys",
+                "description": "Latest 5 surveys submitted",
+                "pdfViewer": {
+                    "title": "Survey Results PDF",
+                    "description": "View the generated PDF for this survey."
+                },
+                "actions": {
+                    "viewPdf": "View PDF",
+                    "sendEmail": "Send email to user",
+                    "interruptAnalysis": "Interrupt analysis",
+                    "retryAnalysis": "Retry analysis",
+                    "analysisInProgress": "Analysis in progress",
+                    "analysisStuck": "Analysis appears stuck. Click to restart."
+                },
+                "table": {
+                    "headers": {
+                        "user": "User",
+                        "surveyId": "Survey ID",
+                        "status": "Status",
+                        "paymentStatus": "Payment Status",
+                        "created": "Created",
+                        "actions": "Actions"
+                    },
+                    "status": {
+                        "pending": "Pending",
+                        "in_progress": "In Progress",
+                        "in_traitment": "In Treatment",
+                        "completed": "Completed",
+                        "failed": "Failed",
+                        "unknown": "Unknown"
+                    },
+                    "paymentStatus": {
+                        "paid": "Paid",
+                        "unpaid": "Unpaid",
+                        "failed": "Failed"
+                    },
+                    "unknown": "Unknown",
+                    "noResults": "No results found."
+                }
+            },
+            "surveyStatus": {
+                "title": "Survey Status",
+                "description": "Distribution of surveys by status"
+            }
+        }
+    },
+    "emails": {
+        "labels": {
+            "confirm": "Confirm",
+            "result": "Result", 
+            "reminder": "Reminder",
+            "feedback": "Feedback"
+        },
+        "status": {
+            "sent": "sent",
+            "pending": "pending",
+            "failed": "failed",
+            "cancelled": "cancelled"
+        },
+        "tooltips": {
+            "confirmEmail": "Confirmation Email",
+            "resultEmail": "Result Email",
+            "reminderEmail": "Reminder Email",
+            "feedbackEmail": "Feedback Email",
+            "sentAt": "Sent",
+            "scheduledFor": "Scheduled",
+            "at": "at"
+        },
+        "messages": {
+            "noEmails": "No emails"
+        }
+    },
+    "chatbot": {
+        "consent": {
+            "title": "Important Notice from medic AI Assistant",
+            "message": "The AIDiagMe AI Assistant provides informational responses based on its training data. Like other AIs such as ChatGPT and Gemini, it can make mistakes, and sometimes the information might be incomplete or inaccurate. We're continuously working to improve accuracy, but please take this into consideration when using AIDiagMe AI.\n\n<strong>Please note:</strong>\n<ul class='mt-3 space-y-2 text-justify'>\n<li><strong>I am an AI assistant, not a doctor.</strong> My role is to help you understand your health information. I do not provide diagnoses, treatment, or medical advice.</li>\n<li><strong>AI can make mistakes.</strong> My answers are automatically generated and may sometimes be inaccurate or incomplete. I am continuously improving.</li>\n<li><strong>Always consult a professional.</strong> For any decisions about your health, speaking with your doctor is essential.</li>\n</ul>\n\nThis tool is for informational purposes only. It does not provide medical advice, diagnosis, or treatment, and it doesn't create a doctor-patient relationship. AIDiagMe isn't liable for any information the AI provides. Always consult a qualified healthcare professional for any health concerns or before making health-related decisions. Your use of this feature means you agree to our <a href=\"https://aidiagme.fr/conditions-generales-d-utilisation/\" target=\"_blank\" class=\"text-blue-600 hover:text-blue-800 underline\">Terms of Service</a> and <a href=\"https://aidiagme.fr/politique-de-confidentialite/\" target=\"_blank\" class=\"text-blue-600 hover:text-blue-800 underline\">Privacy Policy</a>.",
+            "agree": "I understand",
+            "refuse": "Not now",
+            "refusalMessage": "You must agree to the terms to use the AI chatbot."
+        }
+    }
+}
